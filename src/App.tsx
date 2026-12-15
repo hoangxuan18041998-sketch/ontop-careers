@@ -114,12 +114,6 @@ export default function App() {
     }
   }, []);
 
-  const navigateToTypingStudio = useCallback(() => {
-    setActiveView('typing');
-    window.history.replaceState(null, '', '#typing-studio');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, []);
-
   const handleOpenApply = useCallback((jobId?: string) => {
     setApplyModalState({
       isOpen: true,
@@ -177,17 +171,14 @@ export default function App() {
             >
               Tạo CV ứng tuyển
             </a>
-            <button
-              type="button"
-              onClick={navigateToTypingStudio}
-              className={`font-label text-label-lg transition-colors duration-state-change ease-state-change whitespace-nowrap shrink-0 cursor-pointer ${
-                activeView === 'typing'
-                  ? 'text-light-secondary dark:text-teal-accent'
-                  : 'text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-secondary dark:hover:text-teal-accent'
-              }`}
+            <a
+              href={HR_CONTACT.typingTestUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-secondary dark:hover:text-teal-accent transition-colors duration-state-change ease-state-change whitespace-nowrap shrink-0"
             >
               Typing Studio
-            </button>
+            </a>
             <button
               type="button"
               onClick={() => navigateToSection('lien-he')}
@@ -227,7 +218,6 @@ export default function App() {
             onOpenJd={(job) => setActiveJdJob(job)}
             onOpenApply={handleOpenApply}
             onCopy={handleCopy}
-            onOpenTypingStudio={navigateToTypingStudio}
           />
         ) : (
           <div className="flex flex-col gap-gutter-lg flex-1">
@@ -273,13 +263,14 @@ export default function App() {
             >
               Tạo CV Online
             </a>
-            <button
-              type="button"
-              onClick={navigateToTypingStudio}
-              className="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-secondary dark:hover:text-teal-accent cursor-pointer"
+            <a
+              href={HR_CONTACT.typingTestUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-secondary dark:hover:text-teal-accent"
             >
               Typing Studio
-            </button>
+            </a>
             <button
               type="button"
               onClick={() => navigateToSection('lien-he')}

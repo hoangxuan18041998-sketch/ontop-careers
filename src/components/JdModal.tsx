@@ -56,9 +56,17 @@ export function JdModal({ job, onClose, onApplyNow }: JdModalProps) {
           </button>
         </header>
 
-        <p className="font-label text-label-lg text-light-secondary dark:text-teal-accent tabular-nums">
-          {job.salary}
-        </p>
+        <div className="flex flex-col gap-gutter-xs p-gutter-md rounded-md bg-light-surface dark:bg-navy-deep border border-light-secondary/40 dark:border-teal-accent/40">
+          <h4 className="font-label text-label-lg text-light-secondary dark:text-teal-accent">
+            Quyền lợi &amp; Thu nhập
+          </h4>
+          <p className="font-label text-label-lg text-light-secondary dark:text-teal-accent tabular-nums">
+            {job.salary}
+          </p>
+          <p className="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            Cam kết Lương cứng cố định + Thưởng hiệu suất / KPI minh bạch theo kết quả công việc, thanh toán đúng hạn hàng tháng (Remote 100%).
+          </p>
+        </div>
 
         <div className="flex flex-col gap-gutter-xs">
           <h4 className="font-label text-label-lg text-light-primary dark:text-text-bright">

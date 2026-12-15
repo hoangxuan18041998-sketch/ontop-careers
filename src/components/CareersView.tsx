@@ -11,14 +11,12 @@ interface CareersViewProps {
   onOpenJd: (job: JobPosition) => void;
   onOpenApply: (jobId?: string) => void;
   onCopy: (value: string) => void;
-  onOpenTypingStudio: () => void;
 }
 
 export function CareersView({
   onOpenJd,
   onOpenApply,
   onCopy,
-  onOpenTypingStudio,
 }: CareersViewProps) {
   const [selectedCategory, setSelectedCategory] = useState<JobCategoryId>('all');
 
@@ -84,16 +82,17 @@ export function CareersView({
             <span>Tạo CV Online ngay</span>
           </a>
 
-          <button
-            type="button"
-            onClick={onOpenTypingStudio}
+          <a
+            href={HR_CONTACT.typingTestUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-light-surface dark:bg-navy-deep border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-secondary dark:hover:border-teal-accent hover:text-light-secondary dark:hover:text-teal-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-accent whitespace-nowrap shrink-0"
           >
             <span className="material-symbols-outlined text-body-lg" aria-hidden="true">
               keyboard
             </span>
             <span>Kiểm tra gõ phím (Typing Studio)</span>
-          </button>
+          </a>
         </div>
       </section>
 
@@ -137,7 +136,7 @@ export function CareersView({
             </h3>
           </header>
           <p className="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
-            Lương cứng cạnh tranh kết hợp cơ chế hoa hồng rõ ràng theo hiệu suất, thanh toán đúng hạn hàng tháng.
+            Lương cứng cố định + Thưởng hiệu suất / KPI và cơ chế hoa hồng rõ ràng, thanh toán đúng hạn hàng tháng.
           </p>
         </article>
 

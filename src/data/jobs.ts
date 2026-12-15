@@ -30,6 +30,7 @@ export const HR_CONTACT = {
   phone: '0353478290',
   zaloUrl: 'https://zalo.me/0353478290',
   cvBuilderUrl: 'https://ontop-cv.vercel.app',
+  typingTestUrl: 'https://ontop-typing-ten.vercel.app/',
 } as const;
 
 export const GENERAL_REQUIREMENTS: string[] = [
@@ -56,7 +57,7 @@ export const JOBS: JobPosition[] = [
     title: 'Sale Online 1',
     urgent: true,
     portfolioRequired: false,
-    salary: 'Lương 10 - 20 triệu + 22% hoa hồng',
+    salary: 'Lương cứng 10 - 20 triệu + 22% hoa hồng',
     summary: 'Không yêu cầu kinh nghiệm - Đào tạo từ A-Z, cấp ngân sách Ads không giới hạn.',
     jd: [
       'Tiếp nhận data khách hàng có sẵn từ hệ thống marketing, tư vấn và chốt đơn trực tuyến.',
@@ -72,7 +73,7 @@ export const JOBS: JobPosition[] = [
     title: 'Sale Online 2',
     urgent: true,
     portfolioRequired: false,
-    salary: 'Lương 17 - 22 triệu + 20% hoa hồng',
+    salary: 'Lương cứng 17 - 22 triệu + 20% hoa hồng',
     summary: 'Mức lương cứng cao dành cho ứng viên có nền tảng tư vấn, cấp ngân sách Ads không giới hạn.',
     jd: [
       'Trực tiếp tư vấn, đàm phán và chốt hợp đồng/đơn hàng giá trị cao qua kênh trực tuyến.',
@@ -88,13 +89,12 @@ export const JOBS: JobPosition[] = [
     title: 'FK Online',
     urgent: false,
     portfolioRequired: false,
-    salary: 'Thu nhập ổn định lâu dài · Quy trình bài bản',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI',
     summary: 'Công việc ổn định lâu dài, quy trình vận hành chuẩn hóa và đào tạo chi tiết.',
     jd: [
-      'Thực hiện nghiệp vụ vận hành tài khoản và tương tác trực tuyến theo quy trình chuẩn.',
-      'Kiểm tra thông tin, xử lý phản hồi nhanh chóng và đảm bảo trải nghiệm mượt mà.',
-      'Báo cáo kết quả công việc định kỳ theo ca trực cho quản lý bộ phận.',
-      'Phù hợp ứng viên tìm kiếm công việc Remote ổn định, gắn bó lâu dài.',
+      'Kiểm tra và xét duyệt các lệnh nhận KM hoặc lệnh rút tiền của khách.',
+      'Phát hiện, xác minh và xử lý các trường hợp có dấu hiệu gian lận giao dịch bên rút tiền như chơi lạm dụng hay đối đầu hay cược tất tay, lạm dụng khuyến mãi hoặc hoạt động bất thường của KH.',
+      'Thực hiện xét duyệt đơn hàng, đảm bảo thông tin giao dịch chính xác, đầy đủ và tuân thủ quy trình vận hành.',
     ],
   },
   {
@@ -104,7 +104,7 @@ export const JOBS: JobPosition[] = [
     title: 'CSKH Online',
     urgent: false,
     portfolioRequired: false,
-    salary: 'Thu nhập ổn định · Thưởng hiệu suất',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI',
     summary: 'Chăm sóc và hỗ trợ khách hàng trực tuyến, giải đáp thắc mắc kịp thời và chuyên nghiệp.',
     jd: [
       'Tiếp nhận yêu cầu, giải đáp thắc mắc và hướng dẫn khách hàng trên các kênh chat/hotline.',
@@ -153,7 +153,7 @@ export const JOBS: JobPosition[] = [
     title: 'SEO',
     urgent: false,
     portfolioRequired: false,
-    salary: 'Lương cạnh tranh · Thưởng theo Traffic & Top từ khóa',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI (Traffic & Top từ khóa)',
     summary: 'Tối ưu hóa công cụ tìm kiếm, phát triển lưu lượng truy cập tự nhiên bền vững.',
     jd: [
       'Nghiên cứu bộ từ khóa, lập kế hoạch cấu trúc website và chiến lược SEO tổng thể.',
@@ -169,7 +169,7 @@ export const JOBS: JobPosition[] = [
     title: 'Truyền thông',
     urgent: false,
     portfolioRequired: false,
-    salary: 'Lương thỏa thuận theo năng lực · Thưởng chiến dịch',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI chiến dịch',
     summary: 'Sáng tạo nội dung, quản lý kênh truyền thông thương hiệu và gia tăng độ nhận diện.',
     jd: [
       'Lên kế hoạch nội dung và quản lý các kênh truyền thông chính thức của Tập đoàn ONTOP.',
@@ -186,7 +186,7 @@ export const JOBS: JobPosition[] = [
     title: 'UI/UX',
     urgent: false,
     portfolioRequired: true,
-    salary: 'Thu nhập hấp dẫn theo năng lực · Yêu cầu Portfolio',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI · Yêu cầu Portfolio',
     summary: 'Thiết kế giao diện người dùng và tối ưu trải nghiệm sản phẩm số trên web/app.',
     jd: [
       'Thiết kế wireframe, prototype và giao diện UI hoàn chỉnh cho các sản phẩm web/app nội bộ và khách hàng.',
@@ -202,7 +202,7 @@ export const JOBS: JobPosition[] = [
     title: 'Media',
     urgent: true,
     portfolioRequired: true,
-    salary: 'Thu nhập cạnh tranh · Thưởng theo hiệu quả Video',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI Video',
     summary: 'Quay dựng, biên tập video quảng cáo, viral clip và hình ảnh truyền thông.',
     jd: [
       'Lên ý tưởng kịch bản, quay dựng và hậu kỳ video quảng cáo cho TikTok, Facebook Reels, YouTube.',
@@ -218,7 +218,7 @@ export const JOBS: JobPosition[] = [
     title: 'Design',
     urgent: false,
     portfolioRequired: true,
-    salary: 'Thu nhập cạnh tranh · Yêu cầu Portfolio',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI · Yêu cầu Portfolio',
     summary: 'Thiết kế ấn phẩm đồ họa 2D, banner quảng cáo, bộ nhận diện thương hiệu.',
     jd: [
       'Thiết kế banner quảng cáo, poster, thumbnail và ấn phẩm truyền thông số.',
@@ -235,7 +235,7 @@ export const JOBS: JobPosition[] = [
     title: 'Trợ lý Ads',
     urgent: true,
     portfolioRequired: false,
-    salary: 'Lương cứng ổn định + Thưởng hỗ trợ',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI',
     summary: 'Theo dõi ngân sách, tổng hợp báo cáo chỉ số quảng cáo và lưu trữ tài nguyên.',
     jd: [
       'Tổng hợp số liệu chi tiêu, hiệu suất chiến dịch Ads theo khung giờ và theo ngày.',
@@ -251,7 +251,7 @@ export const JOBS: JobPosition[] = [
     title: 'Trợ lý Sale',
     urgent: false,
     portfolioRequired: false,
-    salary: 'Lương cứng ổn định + Thưởng KPI đội nhóm',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI đội nhóm',
     summary: 'Lọc data khách hàng, điều phối lịch hẹn và cập nhật tiến độ chốt đơn.',
     jd: [
       'Tiếp nhận, phân loại và chia data khách hàng cho đội ngũ Sale Online theo ca.',
@@ -267,13 +267,13 @@ export const JOBS: JobPosition[] = [
     title: 'Trợ lý OA',
     urgent: false,
     portfolioRequired: false,
-    salary: 'Lương cứng ổn định · Đào tạo quy trình chi tiết',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI',
     summary: 'Quản lý và vận hành hệ thống Official Account, hỗ trợ điều phối thông tin.',
     jd: [
-      'Quản trị, thiết lập tin nhắn tự động và vận hành các tài khoản Official Account (OA).',
-      'Theo dõi trạng thái hoạt động, kiểm duyệt nội dung gửi đi đúng quy chuẩn.',
-      'Điều phối luồng thông tin giữa khách hàng và các bộ phận liên quan.',
-      'Báo cáo thống kê tương tác và đề xuất tối ưu kịch bản chăm sóc trên OA.',
+      'Giám sát, theo dõi và hỗ trợ công việc của nhân viên.',
+      'Thực hiện các thủ tục nhân sự: nhận việc, nghỉ việc.',
+      'Check góc làm việc, đảm bảo tuân thủ quy định.',
+      'Lập và làm bảng lương cho nhân viên nghỉ việc.',
     ],
   },
   {
@@ -283,7 +283,7 @@ export const JOBS: JobPosition[] = [
     title: 'Trợ lý Kiểm toán',
     urgent: false,
     portfolioRequired: false,
-    salary: 'Thu nhập cạnh tranh · Dành cho người tỉ mỉ với số liệu',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI',
     summary: 'Kiểm tra, đối chiếu số liệu sổ sách, rà soát chứng từ cẩn thận và chính xác.',
     jd: [
       'Kiểm tra, đối chiếu số liệu doanh thu, chi phí Ads và hoa hồng giữa các bộ phận.',
@@ -299,7 +299,7 @@ export const JOBS: JobPosition[] = [
     title: 'Trợ lý Nguyên liệu',
     urgent: false,
     portfolioRequired: false,
-    salary: 'Lương cứng ổn định · Công việc rõ ràng',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI',
     summary: 'Quản lý, theo dõi và điều phối nguồn nguyên liệu phục vụ vận hành liên tục.',
     jd: [
       'Kiểm kê, phân loại và quản lý kho nguyên liệu số / tài nguyên phục vụ vận hành.',
@@ -315,7 +315,7 @@ export const JOBS: JobPosition[] = [
     title: 'Trợ lý SEO',
     urgent: false,
     portfolioRequired: false,
-    salary: 'Lương cứng ổn định · Cơ hội phát triển lên SEO Executive',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI',
     summary: 'Hỗ trợ triển khai từ khóa, kiểm tra bài viết và theo dõi thứ hạng hàng ngày.',
     jd: [
       'Đăng tải, định dạng chuẩn SEO và kiểm tra lỗi chính tả, hình ảnh cho bài viết.',
@@ -332,7 +332,7 @@ export const JOBS: JobPosition[] = [
     title: 'HR',
     urgent: true,
     portfolioRequired: false,
-    salary: 'Lương cứng + Thưởng tuyển dụng theo Headcount',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI tuyển dụng',
     summary: 'Tìm kiếm ứng viên, sàng lọc hồ sơ, sắp xếp phỏng vấn và gắn kết nhân sự.',
     jd: [
       'Đăng tin tuyển dụng đa kênh, tìm kiếm và tiếp cận ứng viên phù hợp cho 19 vị trí của tập đoàn.',
@@ -348,7 +348,7 @@ export const JOBS: JobPosition[] = [
     title: 'IT',
     urgent: false,
     portfolioRequired: false,
-    salary: 'Thu nhập cạnh tranh · Thưởng bảo trì & dự án',
+    salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI dự án',
     summary: 'Hỗ trợ kỹ thuật hệ thống, phần mềm, mạng và bảo mật nội bộ cho nhân sự Remote.',
     jd: [
       'Hỗ trợ kỹ thuật (Helpdesk) từ xa cho nhân sự về phần mềm, tài khoản và kết nối hệ thống.',
