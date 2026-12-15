@@ -27,8 +27,8 @@ export interface JobCategoryTab {
 export const HR_CONTACT = {
   telegramHandle: '@BASTIAN_HRONTOP',
   telegramUrl: 'https://t.me/BASTIAN_HRONTOP',
-  phone: '0353478290',
-  zaloUrl: 'https://zalo.me/0353478290',
+  phone: '0353378290',
+  zaloUrl: 'https://zalo.me/0353378290',
   cvBuilderUrl: 'https://ontop-cv.vercel.app',
   typingTestUrl: 'https://ontop-typing-ten.vercel.app/',
 } as const;
