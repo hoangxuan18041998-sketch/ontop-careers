@@ -1,0 +1,6 @@
+{
+  "name": "ONTOP Careers",
+  "description": "Trang web tuyển dụng chính thức của Tập đoàn ONTOP với 19 vị trí Remote 100%, công cụ nộp CV và ONTOP Typing Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
