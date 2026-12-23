@@ -30,7 +30,7 @@ export const HR_CONTACT = {
   phone: '0353378290',
   zaloUrl: 'https://zalo.me/0353378290',
   cvBuilderUrl: 'https://diyi-cv2.vercel.app',
-  typingTestUrl: 'https://ontop-typing-ten.vercel.app/',
+  typingTestUrl: 'https://10fastfingers.com/vi/typing-test',
 } as const;
 
 export const GENERAL_REQUIREMENTS: string[] = [
