@@ -25,8 +25,8 @@ export interface JobCategoryTab {
 }
 
 export const HR_CONTACT = {
-  telegramHandle: '@BASTIAN_HRONTOP',
-  telegramUrl: 'https://t.me/BASTIAN_HRONTOP',
+  telegramHandle: '@HR_BRANDON89',
+  telegramUrl: 'https://t.me/HR_BRANDON89',
   phone: '0353378290',
   zaloUrl: 'https://zalo.me/0353378290',
   cvBuilderUrl: 'https://ontop-cv.vercel.app',
@@ -172,7 +172,7 @@ export const JOBS: JobPosition[] = [
     salary: 'Lương cứng cố định + Thưởng hiệu suất / KPI chiến dịch',
     summary: 'Sáng tạo nội dung, quản lý kênh truyền thông thương hiệu và gia tăng độ nhận diện.',
     jd: [
-      'Lên kế hoạch nội dung và quản lý các kênh truyền thông chính thức của Tập đoàn ONTOP.',
+      'Lên kế hoạch nội dung và quản lý các kênh truyền thông chính thức của DIYI.',
       'Viết bài PR, thông cáo báo chí, nội dung mạng xã hội thu hút và đúng định vị thương hiệu.',
       'Phối hợp triển khai các chiến dịch truyền thông nội bộ và tuyển dụng.',
       'Đo lường tương tác, mức độ phủ sóng và đề xuất ý tưởng truyền thông mới.',
@@ -223,7 +223,7 @@ export const JOBS: JobPosition[] = [
     jd: [
       'Thiết kế banner quảng cáo, poster, thumbnail và ấn phẩm truyền thông số.',
       'Phát triển bộ nhận diện thương hiệu, tài liệu tuyển dụng và ấn phẩm nội bộ.',
-      'Đảm bảo tính thẩm mỹ, bố cục rõ ràng và đúng quy chuẩn màu sắc của ONTOP.',
+      'Đảm bảo tính thẩm mỹ, bố cục rõ ràng và đúng quy chuẩn màu sắc của DIYI.',
       'Phối hợp linh hoạt với team Marketing để bàn giao thiết kế đúng tiến độ.',
     ],
   },
@@ -354,7 +354,7 @@ export const JOBS: JobPosition[] = [
       'Hỗ trợ kỹ thuật (Helpdesk) từ xa cho nhân sự về phần mềm, tài khoản và kết nối hệ thống.',
       'Quản trị hạ tầng mạng, máy chủ, phân quyền truy cập và sao lưu dữ liệu định kỳ.',
       'Giám sát an toàn thông tin, phát hiện và xử lý kịp thời các lỗ hổng bảo mật.',
-      'Phối hợp triển khai và tối ưu các công cụ làm việc nội bộ của ONTOP.',
+      'Phối hợp triển khai và tối ưu các công cụ làm việc nội bộ của DIYI.',
     ],
   },
 ];

@@ -51,11 +51,11 @@ export function CareersView({
           id="hero-title"
           className="font-display text-display-lg-mobile md:text-display-lg text-light-primary dark:text-text-bright text-balance max-w-4xl"
         >
-          GIA NHẬP ĐỘI NGŨ ONTOP – LÀM VIỆC REMOTE 100%, BỨT PHÁ THU NHẬP
+          GIA NHẬP ĐỘI NGŨ DIYI – LÀM VIỆC REMOTE 100%, BỨT PHÁ THU NHẬP
         </h1>
 
         <p className="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty max-w-2xl">
-          Môi trường làm việc Remote 100% tại nhà, minh bạch và năng động, đo lường hiệu suất rõ ràng theo số liệu thực tế. Tập đoàn ONTOP mang đến thu nhập hấp dẫn, lộ trình thăng tiến rõ ràng và cơ hội phát triển toàn diện.
+          Môi trường làm việc Remote 100% tại nhà, minh bạch và năng động, đo lường hiệu suất rõ ràng theo số liệu thực tế. DIYI mang đến thu nhập hấp dẫn, lộ trình thăng tiến rõ ràng và cơ hội phát triển toàn diện.
         </p>
 
         <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
@@ -103,7 +103,7 @@ export function CareersView({
         className="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch"
       >
         <h2 id="benefits-heading" className="sr-only">
-          Quyền lợi nổi bật tại ONTOP
+          Quyền lợi nổi bật tại DIYI
         </h2>
 
         <article className="h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-navy-card border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
@@ -277,7 +277,7 @@ export function CareersView({
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
             <div className="flex flex-col gap-gutter-xs max-w-xl">
               <span className="font-label text-label-sm text-light-tertiary dark:text-amber-accent uppercase tracking-wider">
-                Bộ phận Tuyển dụng Tập đoàn ONTOP
+                Bộ phận Tuyển dụng DIYI
               </span>
               <h2
                 id="contact-heading"

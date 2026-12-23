@@ -18,7 +18,7 @@ export default function App() {
   const [isDark, setIsDark] = useState<boolean>(() => {
     if (typeof window === 'undefined') return true;
     try {
-      const saved = window.localStorage.getItem('ontop-theme');
+      const saved = window.localStorage.getItem('diyi-theme');
       if (saved === 'light') return false;
       if (saved === 'dark') return true;
     } catch {
@@ -47,7 +47,7 @@ export default function App() {
       root.classList.remove('dark');
     }
     try {
-      window.localStorage.setItem('ontop-theme', isDark ? 'dark' : 'light');
+      window.localStorage.setItem('diyi-theme', isDark ? 'dark' : 'light');
     } catch {
       // Ignore storage access restrictions
     }
@@ -56,8 +56,8 @@ export default function App() {
   useEffect(() => {
     document.title =
       activeView === 'typing'
-        ? 'ONTOP Typing Test — Typing Studio'
-        : 'ONTOP Careers — Tuyển dụng Tập đoàn ONTOP';
+        ? 'DIYI Typing Test — Typing Studio'
+        : 'DIYI Careers — Tuyển dụng DIYI';
   }, [activeView]);
 
   useEffect(() => {
@@ -143,7 +143,7 @@ export default function App() {
             </div>
             <div className="flex items-baseline gap-gutter-xs whitespace-nowrap">
               <span className="font-headline text-headline-md text-light-primary dark:text-text-bright tracking-tight">
-                ONTOP
+                DIYI
               </span>
               <span className="font-label text-label-lg text-light-tertiary dark:text-amber-accent">
                 {activeView === 'typing' ? 'Typing Studio' : 'Careers'}
@@ -230,10 +230,10 @@ export default function App() {
                 <span className="material-symbols-outlined text-body-lg" aria-hidden="true">
                   arrow_back
                 </span>
-                <span>Quay lại ONTOP Careers</span>
+                <span>Quay lại DIYI Careers</span>
               </button>
               <span className="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
-                Bài kiểm tra đánh máy chính thức của Tập đoàn ONTOP
+                Bài kiểm tra đánh máy chính thức của DIYI
               </span>
             </div>
             <TypingStudioView isModalOpen={isAnyModalOpen} />
@@ -245,7 +245,7 @@ export default function App() {
       <footer className="w-full border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low pt-gutter-lg pb-24 px-page-margin">
         <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
           <span className="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
-            © Tập đoàn ONTOP — ONTOP Careers
+            © DIYI — DIYI Careers
           </span>
           <div className="flex flex-wrap items-center gap-gutter-lg">
             <button
@@ -288,7 +288,7 @@ export default function App() {
           href={HR_CONTACT.telegramUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Chat Telegram HR ONTOP"
+          aria-label="Chat Telegram HR DIYI"
           className="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary dark:bg-teal-accent text-light-on-secondary dark:text-dark-on-primary font-label text-label-sm shadow-lg transition-transform duration-state-change ease-state-change hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-accent"
         >
           <span className="material-symbols-outlined text-body-lg" aria-hidden="true">
@@ -300,7 +300,7 @@ export default function App() {
           href={HR_CONTACT.zaloUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Chat Zalo HR ONTOP"
+          aria-label="Chat Zalo HR DIYI"
           className="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-tertiary dark:bg-amber-accent text-light-on-tertiary dark:text-dark-on-tertiary font-label text-label-sm shadow-lg transition-transform duration-state-change ease-state-change hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-accent"
         >
           <span className="material-symbols-outlined text-body-lg" aria-hidden="true">

@@ -62,7 +62,7 @@ export function ApplyModal({ isOpen, initialJobId, onClose, onCopy }: ApplyModal
 
     setFormError('');
     const summaryLines = [
-      `Ứng tuyển ONTOP Careers`,
+      `Ứng tuyển DIYI Careers`,
       `Vị trí: ${selectedJob.title} (${selectedJob.groupLabel})`,
       `Họ tên: ${trimmedName}`,
       `SĐT/Zalo: ${cleanedPhone}`,
@@ -87,7 +87,7 @@ export function ApplyModal({ isOpen, initialJobId, onClose, onCopy }: ApplyModal
         <header className="flex items-start justify-between gap-gutter-md">
           <div className="flex flex-col gap-gutter-xs">
             <span className="font-label text-label-sm text-light-tertiary dark:text-amber-accent">
-              Hồ sơ ứng tuyển ONTOP Careers
+              Hồ sơ ứng tuyển DIYI Careers
             </span>
             <h3
               id="apply-modal-title"
@@ -111,7 +111,7 @@ export function ApplyModal({ isOpen, initialJobId, onClose, onCopy }: ApplyModal
         <div className="p-gutter-md rounded-md bg-light-surface dark:bg-navy-deep border border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
           <div className="flex flex-col gap-gutter-xs">
             <span className="font-label text-label-lg text-light-primary dark:text-text-bright">
-              Chưa có CV? Tạo nhanh chuẩn ONTOP
+              Chưa có CV? Tạo nhanh chuẩn DIYI
             </span>
             <span className="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
               Xuất file PDF chuyên nghiệp chỉ trong 2 phút.
@@ -245,7 +245,7 @@ export function ApplyModal({ isOpen, initialJobId, onClose, onCopy }: ApplyModal
               className="p-gutter-md rounded-md bg-light-secondary-container dark:bg-dark-secondary-container border border-light-secondary dark:border-teal-accent text-light-on-secondary-container dark:text-teal-accent font-body text-body-md flex flex-col gap-gutter-sm"
             >
               <p>
-                Đã ghi nhận hồ sơ ứng tuyển vị trí <strong>{selectedJob.title}</strong> thành công! Bộ phận HR ONTOP sẽ liên hệ bạn qua Zalo/Telegram trong thời gian sớm nhất.
+                Đã ghi nhận hồ sơ ứng tuyển vị trí <strong>{selectedJob.title}</strong> thành công! Bộ phận HR DIYI sẽ liên hệ bạn qua Zalo/Telegram trong thời gian sớm nhất.
               </p>
               <div className="flex flex-wrap items-center gap-gutter-xs">
                 <button
