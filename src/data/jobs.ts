@@ -29,7 +29,7 @@ export const HR_CONTACT = {
   telegramUrl: 'https://t.me/HR_BRANDON89',
   phone: '0353378290',
   zaloUrl: 'https://zalo.me/0353378290',
-  cvBuilderUrl: 'https://ontop-cv.vercel.app',
+  cvBuilderUrl: 'https://diyi-cv2.vercel.app',
   typingTestUrl: 'https://ontop-typing-ten.vercel.app/',
 } as const;
 
